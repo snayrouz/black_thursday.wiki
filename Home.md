@@ -19,9 +19,9 @@ Learn an agile approach to building software
 
 This project will be assessed with the help of a spec harness. The README.md file includes instructions for setup and usage.
 
-## Key Concepts ##
+### Key Concepts ###
 
-### From a technical perspective, this project will emphasize: ###
+From a technical perspective, this project will emphasize:
 
 * File I/O
 * Relationships between objects
